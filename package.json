@@ -1,0 +1,29 @@
+{
+  "name": "pi-llm-speed",
+  "version": "0.1.0",
+  "description": "Switch Codex subscription service tiers in Pi with /fast and /ultrafast, scoped per session, project, or globally.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "keywords": ["pi-package", "pi-extension", "codex", "service-tier", "fast", "ultrafast"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WangTingYeYe/pi-llm-speed.git"
+  },
+  "homepage": "https://github.com/WangTingYeYe/pi-llm-speed#readme",
+  "bugs": "https://github.com/WangTingYeYe/pi-llm-speed/issues",
+  "files": ["index.ts", "CHANGELOG.md"],
+  "scripts": {
+    "test": "python3 tests/smoke.py",
+    "test:live": "python3 tests/smoke.py --live"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}

@@ -1,0 +1,7 @@
+/dist/
+/node_modules/
+/.pi/
+/.npmrc
+/.env*
+__pycache__/
+.DS_Store
