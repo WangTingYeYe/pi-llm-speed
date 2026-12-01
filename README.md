@@ -1,5 +1,7 @@
 # Pi LLM Speed
 
+[GitHub 源码 / Source: WangTingYeYe/pi-llm-speed](https://github.com/WangTingYeYe/pi-llm-speed) · [问题反馈 / Issues](https://github.com/WangTingYeYe/pi-llm-speed/issues) · [npm](https://www.npmjs.com/package/pi-llm-speed)
+
 Switch Codex subscription service tiers in [Pi](https://pi.dev/) with `/fast` (⚡) and `/ultrafast` (⚡⚡). Add `project` or `global` to set defaults beyond the current session. Use `/speed` to inspect settings, `/speed standard` to request the standard tier, and `/speed inherit` to clear an override. The extension uses Pi's existing `openai-codex` login and leaves the model and reasoning effort unchanged.
 
 在 Pi 里切换 Codex 订阅模型的服务档位。插件复用 Pi 已登录的 `openai-codex`，不读取或另存 OAuth 凭证，也不改变模型、推理等级或限流配置。
@@ -7,10 +9,10 @@ Switch Codex subscription service tiers in [Pi](https://pi.dev/) with `/fast` (�
 ## 安装 / Install
 
 ```sh
-pi install git:github.com/WangTingYeYe/pi-llm-speed@v0.1.0
+pi install npm:pi-llm-speed
 ```
 
-npm 发布后也可以用 `pi install npm:pi-llm-speed` 安装。两种方式选一种即可。之前手动安装过的用户，应先移除 `~/.pi/agent/extensions/llm-speed.ts`，避免命令重复注册。启动 Pi，或在已打开的 Pi 内执行 `/reload`。
+也可以从 GitHub 安装：`pi install git:github.com/WangTingYeYe/pi-llm-speed@v0.1.0`。两种方式选一种即可。之前手动安装过的用户，应先移除 `~/.pi/agent/extensions/llm-speed.ts`，避免命令重复注册。启动 Pi，或在已打开的 Pi 内执行 `/reload`。
 
 需要支持 `before_provider_request` 的 Pi（已在 Pi 1.7.0 验证）。开发时可在仓库根目录运行 `pi -e ./index.ts`。
 

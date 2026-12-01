@@ -10,7 +10,9 @@
     "url": "git+https://github.com/WangTingYeYe/pi-llm-speed.git"
   },
   "homepage": "https://github.com/WangTingYeYe/pi-llm-speed#readme",
-  "bugs": "https://github.com/WangTingYeYe/pi-llm-speed/issues",
+  "bugs": {
+    "url": "https://github.com/WangTingYeYe/pi-llm-speed/issues"
+  },
   "files": ["index.ts", "CHANGELOG.md"],
   "scripts": {
     "test": "python3 tests/smoke.py",
